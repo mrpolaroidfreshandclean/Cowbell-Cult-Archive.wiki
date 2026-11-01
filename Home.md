@@ -12,7 +12,5 @@ PILGRIM'S DISCORD PROFILE
 
 <img width="600" height="350" alt="Screenshot 2026-11-01 at 08-11-20 COWBELL CULT FULL TIMELINE - YouTube" src="https://github.com/user-attachments/assets/e95ab602-4004-46f4-8468-e5340b34022e" />
 
-[![COWBELL CULT FULL TIMELINE](https://img.youtube.com/vi/rSeWFYYuxbI/hqdefault.jpg)](https://www.youtube.com/watch?v=rSeWFYYuxbI)
-
-
+<video src="assets2/COWBELL-CULT-FULL-TIMELINE_001_1080p.mp4" controls autoplay loop muted width="100%"></video>
 
