@@ -9,7 +9,7 @@ PILGRIM'S DISCORD PROFILE
 
 # Cowbell cult's official channel timeline video
 
-<img width="640" height="500" alt="Screenshot 2026-11-01 at 08-11-20 COWBELL CULT FULL TIMELINE - YouTube" src="https://github.com/user-attachments/assets/e95ab602-4004-46f4-8468-e5340b34022e" />
+<img width="640" height="400" alt="Screenshot 2026-11-01 at 08-11-20 COWBELL CULT FULL TIMELINE - YouTube" src="https://github.com/user-attachments/assets/e95ab602-4004-46f4-8468-e5340b34022e" />
 
 
 
