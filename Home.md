@@ -14,15 +14,14 @@ PILGRIM'S DISCORD PROFILE
 https://github.com/user-attachments/assets/fb85fae3-c265-4e00-a2d5-2adad6cadeea
 
 
-History
 
-Every release and member change on record, from the founding in October 2020 to the DMCA takedowns that ended the run in late 2024.
+# Every release and member change on record, from the founding in October 2020 to the DMCA takedowns that ended the run in late 2024.
 
-2020
+#2020
 
 Roster +
 
-Oct 12, 2020
+* Oct 12, 2020
 
 Collective Founded
 
@@ -30,7 +29,9 @@ pilgrim (a.k.a. Grimane) starts Cowbell Cult. Original lineup: C4, JOEHDAH, Joet
 
 Release
 
-Oct 23, 2020
+* Oct 23, 2020
+
+<img width="1200" height="1200" alt="Cover" src="https://github.com/user-attachments/assets/de0ab7f3-d652-421e-8279-b89975e5d376" />
 
 Vol. 1
 
@@ -38,7 +39,7 @@ The debut tape, including JOEHDAH — "Smoke," the group’s most-played track.
 
 Release
 
-Oct 30, 2020
+* Oct 30, 2020
 
 Vol. 2
 
@@ -46,7 +47,7 @@ The second volume, a week after the first.
 
 Release
 
-Oct 31, 2020
+* Oct 31, 2020
 
 Forbidden Tape
 
@@ -54,7 +55,7 @@ A side release on Halloween, between the numbered volumes.
 
 Release
 
-Nov 8, 2020
+* Nov 8, 2020
 
 Memphis RevivalPulled Nov 24
 
@@ -62,7 +63,7 @@ A full-length in the Memphis style. Taken down about two weeks after release.
 
 Release
 
-Nov 20, 2020
+* Nov 20, 2020
 
 Vol. 3 (old)Pulled Nov 24
 
@@ -70,17 +71,17 @@ An early third volume, taken down the same day as Memphis Revival and later repl
 
 Loss
 
-Nov 24, 2020
+* Nov 24, 2020
 
 First Takedowns
 
 Memphis Revival and the original Vol. 3 are both pulled — the first copyright takedowns affecting the catalog.
 
-2021
+# 2021
 
 Release
 
-Jan 20–23, 2021
+* Jan 20–23, 2021
 
 Vol. 3
 
@@ -88,7 +89,7 @@ The third volume is re-released. Sources differ between Jan 20th and Jan 23rd.
 
 Roster +
 
-Early 2021
+* Early 2021
 
 $werve Affiliates
 
@@ -96,7 +97,7 @@ Producer $werve becomes affiliated with the collective. CITY LIGHT$ is among the
 
 Release
 
-Apr 17, 2021
+# Apr 17, 2021
 
 Vol. 4
 
@@ -104,37 +105,37 @@ The fourth volume.
 
 Release
 
-Nov 6, 2021
+* Nov 6, 2021
 
 Vol. 5
 
 Includes JOEHDAH — COP KILLAZ, one of the group’s most-played tracks.
 
-2022
+# 2022
 
 Release
 
-Jun 19, 2022
+* Jun 19, 2022
 
 Vol. 6
 
 The sixth volume.
 
-2023
+# 2023
 
 Release
 
-Oct 31, 2023
+* Oct 31, 2023
 
 Vol. 7
 
 The seventh volume, released on Halloween.
 
-2024
+# 2024
 
 Release
 
-Aug 9, 2024
+* Aug 9, 2024
 
 Yo Turn (single)Later removed
 
@@ -142,7 +143,7 @@ A single with Always Proper, Remymane and camo mane. The final release; pulled a
 
 Loss
 
-Aug–Sep 2024
+* Aug–Sep 2024
 
 Disbanded
 
