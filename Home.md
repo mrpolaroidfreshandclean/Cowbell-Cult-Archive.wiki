@@ -1,3 +1,6 @@
 Welcome to the Cowbell-Cult-Archive wiki!
 
-Hey!! this is the wiki, here you can see photos, audios, history, and everything
+Cowbell cult was created by Pigrilm (aka as pilgrim, uzimane, grimane,)
+
+<img width="404" height="606" alt="image" src="https://github.com/user-attachments/assets/8df4a22e-f278-453e-bed3-44f217638970" />
+
