@@ -69,7 +69,9 @@ Release
 
 * Nov 8, 2020
 
-* insert menphis revival image 
+ <p>
+  <img src="https://github.com/mrpolaroidfreshandclean/Cowbell-Cult-Archive/blob/main/assets2/old%20vol.3.webp?raw=true" width="150" 
+</p>
 
 Memphis Revival Pulled Nov 24
 
