@@ -193,4 +193,6 @@ Loss
 
 Disbanded
 
-A series of DMCA takedowns from Sun City Publishing removes much of the catalog. Cowbell Cult disbands after nearly four years.
+# A series of DMCA takedowns from Sun City Publishing removes much of the catalog. Cowbell Cult disbands after nearly four years.
+
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/93d17a8d-30b5-46ad-b67b-53ef13d260d2" />
