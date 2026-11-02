@@ -31,7 +31,10 @@ Release
 
 * Oct 23, 2020
 
-<img width="1200" height="1200" alt="Cover" src="https://github.com/user-attachments/assets/de0ab7f3-d652-421e-8279-b89975e5d376" />
+<p>
+  <img src="https://raw.githubusercontent.com/umovoquebrado-svg/cowbellcultarchiveDownload.github.io/main/assets2/vol1.png" width="150" 
+  Vol.1  
+</p>
 
 Vol. 1
 
